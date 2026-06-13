@@ -1,8 +1,8 @@
 # Olá, eu sou o Mateus Penha 👋
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mateuspenha&show_icons=true&theme=nord&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Mateus" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mateuspenha&layout=compact&theme=nord&langs_count=6" alt="Linguagens mais usadas" height="180em" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mateuspenhakode&show_icons=true&theme=nord&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Mateus" height="180em" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mateuspenhakode&layout=compact&theme=nord&langs_count=6" alt="Linguagens mais usadas" height="180em" />
 </div>
 
 ---
