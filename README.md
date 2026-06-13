@@ -1,8 +1,8 @@
 # Olá, eu sou o Mateus Penha 👋
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mateuspenhakode&show_icons=true&theme=nord&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Mateus" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mateuspenhakode&layout=compact&theme=nord&langs_count=6" alt="Linguagens mais usadas" height="180em" />
+  <img src="https://img.shields.io/badge/Status-Desenvolvedor_Corporativo-005C9E?style=for-the-badge&logo=github" alt="Status" />
+  <img src="https://img.shields.io/badge/Foco-Fábrica_de_Software-2e3440?style=for-the-badge" alt="Foco" />
 </div>
 
 ---
@@ -56,4 +56,11 @@ Aqui estão algumas das principais ferramentas, linguagens e ambientes que utili
 
 ### 📫 Vamos nos conectar?
 
-* **LinkedIn:**
+* **LinkedIn:** [linkedin.com/in/mateuspenha](https://linkedin.com/in/mateuspenha)
+* **Website:** [kodesoftware.com.br](https://kodesoftware.com.br)
+
+<br />
+
+<div align="center">
+  <img src="https://img.shields.io/github/search/mateuspenhakode/mateuspenhakode/views?logo=github&label=Visitas%20ao%20Perfil&color=005C9E&style=flat-square" alt="Contador de Visitas" />
+</div>
